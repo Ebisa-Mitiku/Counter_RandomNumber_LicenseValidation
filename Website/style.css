@@ -1,0 +1,31 @@
+#count{
+    display:block;
+    text-align:center;
+    font-size:10em;
+    font-family: Helvetica;
+}
+
+#btnContainer{
+    text-align:center;
+    border: solid;
+    padding-bottom: 20px;
+    border-radius: 1.5em;
+    border:none;
+    background-color: rgb(144, 49, 203);
+}
+
+button{
+    padding:10px 20px;
+    font-size: 1.5em;
+    color:white;
+    background-color: rgb(232, 20, 140);
+    border-radius: 5px;
+    cursor:pointer;
+    transition: background-color 0.25s;
+    border-radius: 1rem;
+    border:none;
+
+}
+button:hover{
+    background-color: rgb(226, 43, 43);
+}
